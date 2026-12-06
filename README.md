@@ -55,6 +55,8 @@ Deactivate it, or add `define( 'OPENVAULT_WPML_GUARD', false );` to wp-config.ph
 
 Also on wordpress.org: [Cloudflare Turnstile for Elementor Forms](https://wordpress.org/plugins/openvault-human-check-for-elementor-forms/), [reCAPTCHA for Elementor Forms](https://wordpress.org/plugins/openvault-spam-shield-with-recaptcha-for-elementor/), [Mega Menu for Elementor](https://wordpress.org/plugins/openvault-mega-menu-for-elementor/).
 
+All our wordpress.org plugins: [profiles.wordpress.org/openvault](https://profiles.wordpress.org/openvault/).
+
 The changelog is in [readme.txt](readme.txt). Issues and pull requests are welcome.
 
 Made by [OpenVault](https://openvault.pro?utm_source=github&utm_medium=readme&utm_campaign=openvault-addon-guard-for-wpml). Not affiliated with WordPress, Elementor or WPML; their names are trademarks of their owners.
