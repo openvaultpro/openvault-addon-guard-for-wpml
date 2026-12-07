@@ -2,9 +2,9 @@
 
 # OpenVault Add-on Guard for WPML
 
-![Version](https://img.shields.io/badge/version-1.1.0-c8ff3e) ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4) ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
+![Version](https://img.shields.io/badge/version-1.0.0-c8ff3e) ![WordPress](https://img.shields.io/badge/WordPress-5.8%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4) ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
 
-Emails you when your site stops showing translated: WPML or an add-on deactivated or silently not loading, fatal errors, one language left.
+Warns you when WPML silently stops loading String Translation, WooCommerce Multilingual or another add-on because their versions no longer match.
 
 **[Download the free plugin](https://openvault.pro/plugins/openvault-addon-guard-for-wpml?utm_source=github&utm_medium=readme&utm_campaign=openvault-addon-guard-for-wpml)** · [Plugin page and docs](https://openvault.pro/plugins/openvault-addon-guard-for-wpml?utm_source=github&utm_medium=readme&utm_campaign=openvault-addon-guard-for-wpml) · [All OpenVault plugins](https://openvault.pro/plugins?utm_source=github&utm_medium=readme&utm_campaign=openvault-addon-guard-for-wpml)
 
@@ -25,22 +25,9 @@ installed and active, and also detects WPML's String Translation stand-in. It ch
 
 * 90 seconds after any plugin update, activation, deactivation or deletion (through
   WP-Cron, so it never slows the update down);
-* every hour;
+* once a day;
 * whenever the String Translation stand-in shows up, which also catches changes made by
   FTP or by restoring a backup.
-
-It also watches the translation plugins themselves (WPML and its add-ons, Polylang,
-Polylang for WooCommerce, TranslatePress, Weglot and GTranslate) and emails you:
-
-* at once when one is deactivated, with the user who did it (several in one go arrive in a
-  single email);
-* when one disappears without being deactivated (deleted by FTP, a restored backup);
-* when one shows as active but has not loaded (a broken update, incompatible versions);
-* when the site goes from two or more languages to one;
-* when a file of one of them throws a fatal error (at most one email an hour per plugin).
-
-The first check only records what loads and how many languages there are, so it never
-alerts about the state the site was already in.
 
 If something is off you get a notice in the dashboard and an email with what is not loading
 and which version it needs. The email repeats once a day while it stays broken and once more
